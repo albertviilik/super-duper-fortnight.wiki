@@ -1,0 +1,1 @@
+Copyright © Albert Viilik 2021
